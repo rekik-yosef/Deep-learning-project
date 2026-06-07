@@ -1,0 +1,5 @@
+train: dataset/Traffic Dataset/images/train
+val: dataset/Traffic Dataset/images/val
+
+nc: 1
+names: ['vehicle']
